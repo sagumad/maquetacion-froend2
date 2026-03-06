@@ -1,0 +1,45 @@
+.navbar {
+  width: 100%;
+  background-color: #d4c5b9;
+  border-bottom: 2px solid #999;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 16px;
+  height: 100px;
+}
+
+.navbar-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .navbar-content {
+    padding: 16px 12px;
+    height: 70px;
+  }
+
+  .navbar-title {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-content {
+    padding: 12px 8px;
+    height: 60px;
+  }
+
+  .navbar-title {
+    font-size: 14px;
+  }
+}

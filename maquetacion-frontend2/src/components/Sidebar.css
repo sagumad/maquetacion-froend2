@@ -1,0 +1,210 @@
+.sidebar {
+  width: 300px;
+  height: 100%;
+  background-color: #c9b5a8;
+  padding: 12px 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.sidebar-card {
+  background-color: #fff;
+  border-radius: 10px;
+  border: 1px solid #b8a89c;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  width: 250px;
+  height: 550px;
+  margin: 50px;
+  flex: none;
+}
+
+.sidebar-card-top {
+  background-color: #e8ddd5;
+  padding: 18px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 140px;
+  border-bottom: 1px solid #b8a89c;
+  flex: 1;
+}
+
+.sidebar-card-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  text-align: center;
+  letter-spacing: 0.8px;
+  line-height: 1.5;
+}
+
+.sidebar-card-bottom {
+  background-color: #fff;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 140px;
+  flex-grow: 1;
+}
+
+.sidebar-card-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 1024px) {
+  .sidebar {
+    width: 260px;
+    padding: 20px 14px;
+  }
+
+  .sidebar-card {
+    max-width: 230px;
+  }
+
+  .sidebar-card-top {
+    padding: 24px 20px;
+    min-height: 130px;
+  }
+
+  .sidebar-card-title {
+    font-size: 13px;
+  }
+
+  .sidebar-card-bottom {
+    padding: 18px;
+    min-height: 75px;
+  }
+
+  .sidebar-card-label {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 0;
+  }
+
+  .sidebar-card {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .sidebar-card-top {
+    padding: 24px 20px;
+    min-height: 120px;
+  }
+
+  .sidebar-card-title {
+    font-size: 14px;
+  }
+
+  .sidebar-card-bottom {
+    padding: 18px;
+    min-height: 80px;
+  }
+
+  .sidebar-card-label {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    padding: 12px;
+  }
+
+  .sidebar-card-top {
+    padding: 20px 16px;
+    min-height: 110px;
+  }
+
+  .sidebar-card-title {
+    font-size: 12px;
+  }
+
+  .sidebar-card-bottom {
+    padding: 16px;
+    min-height: 70px;
+  }
+
+  .sidebar-card-label {
+    font-size: 10px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 0;
+  }
+
+  .sidebar-card {
+    width: 100%;
+  }
+
+  .sidebar-card-top {
+    padding: 28px 20px;
+    min-height: 150px;
+  }
+
+  .sidebar-card-title {
+    font-size: 15px;
+  }
+
+  .sidebar-card-bottom {
+    padding: 20px;
+    min-height: 80px;
+  }
+
+  .sidebar-card-label {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    padding: 12px;
+  }
+
+  .sidebar-card-top {
+    padding: 20px 16px;
+    min-height: 120px;
+  }
+
+  .sidebar-card-title {
+    font-size: 13px;
+  }
+
+  .sidebar-card-bottom {
+    padding: 16px;
+    min-height: 70px;
+  }
+
+  .sidebar-card-label {
+    font-size: 11px;
+  }
+}
+
+  .sidebar-label {
+    font-size: 12px;
+  }
+
